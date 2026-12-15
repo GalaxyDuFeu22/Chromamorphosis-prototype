@@ -1673,7 +1673,9 @@
         
         "gallery": [
             "img/characters/Ara/ara_01.png",
-            "img/characters/Ara/ara_02.png"
+            "img/characters/Ara/ara_02.png",
+            "img/characters/Ara/ara_03.png",
+            "img/characters/Ara/ara_04.png"
             ],
 
         "videos": {
@@ -1800,7 +1802,8 @@
             "img/characters/Alison/alison_01.png",
             "img/characters/Alison/alison_02.png",
             "img/characters/Alison/alison_03.png",
-            "img/characters/Alison/alison_04.png"
+            "img/characters/Alison/alison_04.png",
+            "img/characters/Alison/alison_05.png"
             ],
 
         "videos": {

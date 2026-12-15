@@ -150,8 +150,8 @@ footer{
 }
 
 .characterCard>a>img {
-        width: 200px;
-        height: 200px;
+        width: 220px;
+        height: 220px;
         margin: auto;
         object-fit: cover;
     }
@@ -604,21 +604,33 @@ footer{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
-    gap: 50px;
     border: 6px solid transparent;
     border-image: url(img/blackBorder.PNG) 22;
     border-image-outset: 6px;
-    background-color: var(--color01);
-    padding: 20px;
+    background-color: var(--color02);
+    padding: 15px;
     max-width: 80%;
     margin-inline: auto;
 }
+    #messageSection>hr {
+        margin: 0;
+        width: 100%;
+    }
 .messageDiv {
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 600px;
+    margin-block: 40px;
+    max-width: 100%;
 }
+    .messageDiv>h2 {
+        margin:0;
+    }
+    .messageDiv>div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 
 #sendMessage {
         color: white;
@@ -626,12 +638,28 @@ footer{
         border: 6px solid transparent;
         border-image: url(img/blackBorder.PNG) 22;
         border-image-outset: 6px;
-        background-color: var(--color02);
-        width: 200px;
+        background-color: var(--color01);
+        max-width: 200px;
     }
     #sendMessage:active {
         filter: grayscale(0.8);
         transform: translateY(5px);
+    }
+
+    #qnaSearch {
+        border: 6px solid transparent;
+        border-image: url(img/blackBorder.PNG) 22;
+        border-image-outset: 6px;
+        margin-block: 20px;
+        font-size: 16px;
+        max-width: 50%;
+    }
+    #qnaSearch:focus {
+        outline: none;
+    }
+    #qnaSearchIcon{
+        margin-inline: 10px;
+        max-height: 50px;
     }
 
 /* CREATE YOUR OWN PROTECTOR PAGE */
@@ -821,7 +849,7 @@ footer{
 
 /* HOVER ONLY ON PC */
 @media (hover: hover) {
-    #languages>button:hover, .imgcard:hover, button:hover, .characterCard>a>img:hover, .imgsocial:hover, #back:hover  {
+    #languages>button:hover, .imgcard:hover, button:hover, .characterCard>a>img:hover, .imgsocial:hover, #back:hover, #sendMessage:hover  {
         transform: scale(1.05);
     }
 
@@ -935,11 +963,16 @@ footer{
 #prev-btn, #next-btn {
     padding-block: 5px;
     padding-inline: 20px;
-    transition: 0.2s;
     margin: 20px;
     position: relative;
     top: -300px;
+    max-width: 72px;
+    cursor: pointer;
+    transition: 0.2s;
 }
+    #prev-btn:active, #next-btn:active {
+        filter: brightness(1.2);
+    }
 
 #p1 {
     z-index: 7;
